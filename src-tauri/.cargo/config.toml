@@ -1,0 +1,6 @@
+[target.'cfg(all(not(target_os = "android"), not(target_os = "ios")))']
+rustflags = ["--cfg", "notauri_module"]
+
+[env]
+# For development speed
+CARGO_NET_RETRY = "3"
